@@ -1,0 +1,7 @@
+models:
+  solver: "anthropic/claude-haiku-4.5"
+  extractor: "anthropic/claude-haiku-4.5"
+  tutor: "anthropic/claude-haiku-4.5"
+
+pdf:
+  engine: "native"  # "pdf-text" (free) or "mistral-ocr" ($2/1000 pages) or "native" (only works for models that accept PDFs by default)
